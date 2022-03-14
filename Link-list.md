@@ -8,6 +8,7 @@
 #### useful
 * [Explains shell commands](https://explainshell.com/)
 * [Bash Manual](https://www.gnu.org/software/bash/manual/bash.html)
+* [Toni & Tim's minishell](https://github.com/toni-schmitt/minishell)
 
 ***
 
