@@ -9,7 +9,7 @@
 * [Explains shell commands](https://explainshell.com/)
 * [Bash Manual](https://www.gnu.org/software/bash/manual/bash.html)
 * [Toni & Tim's minishell](https://github.com/toni-schmitt/minishell)
-
+* [fancy text art generator with lots of options!](https://patorjk.com/software/taag/#p=display&f=Graffiti&t=Type%20Something%20)
 ***
 
 ##### links i got from khammers
