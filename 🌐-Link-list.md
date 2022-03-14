@@ -1,5 +1,3 @@
-## **🌐 <span style="color: #6d1212;">useful and important links</span>**
-
 #### essential
 * [Lexer implementation by guy who made programming language](https://www.youtube.com/watch?v=Tfhm0yQ9P8Q)
 
