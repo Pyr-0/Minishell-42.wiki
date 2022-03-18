@@ -3,17 +3,22 @@ which people have great minishells:
 - Eric / Davina
 - TJensen / Hannes
 so, what all needs to be handled:
+-in main loop: history append thingy
 - lexer: just divide all the tokens -> don't use isalnum, just treat them as normal characters! if you have unclosed quotes, just read them as normal characters!
  
 - parser: handle " and ' (double and single quotes), $ (in quotes too, unlike the redirections)
 > - maybe already pair into pipes (error: nothing to left or right of pipe), and connect to redirections (error: end of line or pipe to the right of redirection). mayyyyybe we can also already open the heredocs? not sure, would be kind of weird.
 
 - so now we have everything how it should be, and pipe/redirection errors are handled. now, we can start executing, right?
-- i guess, first comes input/output creator. not sure if this is parser stuff. we can 
+- i guess, first comes input/output creator. not sure if this is parser stuff. so we create and/or open the proper documents with the proper flags. if one is not needed/overwritten, close it!! we save the file descriptors, pipes too.
+- then, the executor? for every command, check if it's inbuilt or not. if it is, go to the inbuilt function, if not, use execve. for both, we fork before, and then change stdin to its input fd and stdout to its output fd. after execution fd needs to be closed? use wait/waitpid to collect exit status? 
 
+***
+- code the inbuilt functions
+- save environment variables somewhere, replace them when $ is used. -> what if word after $ is not in the env?
+- $?, but that will be easy.
+- ctrl-c, ctrl-d, ctrl-\ (look into what should happen in shell and in here doc (asked in eval!)
 global: exit status
-history??????
-where to get cmd path?
 
 
 cat | cat | ls
