@@ -1,4 +1,3 @@
-# to continue, look at the subject too!
 which people have great minishells:
 - Eric / Davina
 - TJensen / Hannes
