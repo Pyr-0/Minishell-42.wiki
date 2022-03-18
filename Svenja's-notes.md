@@ -11,7 +11,7 @@ so, what all needs to be handled:
 
 - so now we have everything how it should be, and pipe/redirection errors are handled. now, we can start executing, right?
 - i guess, first comes input/output creator. not sure if this is parser stuff. so we create and/or open the proper documents with the proper flags. if one is not needed/overwritten, close it!! we save the file descriptors, pipes too.
-- then, the executor? for every command, check if it's inbuilt or not. if it is, go to the inbuilt function, if not, use execve. for both, we fork before, and then change stdin to its input fd and stdout to its output fd. after execution fd needs to be closed? use wait/waitpid to collect exit status? 
+- then, the executor? for every command, check if it's inbuilt or not. if it is, go to the inbuilt function, if not, use execve. for both, we fork before, and then change stdin to its input fd and stdout to its output fd. after execution fd needs to be closed? it's complicated, do in code, have to used dup and dup2. use wait/waitpid to collect exit status? 
 
 ***
 - code the inbuilt functions
