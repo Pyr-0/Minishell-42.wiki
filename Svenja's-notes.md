@@ -18,7 +18,7 @@ so, what all needs to be handled:
 - save environment variables somewhere, replace them when $ is used. -> what if word after $ is not in the env?
 - $?, but that will be easy.
 - ctrl-c, ctrl-d, ctrl-\ (look into what should happen in shell and in here doc (asked in eval!)
-global: exit status
+- global: exit status
 
 
 cat | cat | ls
