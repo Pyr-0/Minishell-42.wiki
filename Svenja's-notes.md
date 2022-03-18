@@ -3,7 +3,8 @@ which people have great minishells:
 - Eric / Davina
 - TJensen / Hannes
 so, what all needs to be handled:
--in main loop: history append thingy
+- in main loop: history append thingy
+
 - lexer: just divide all the tokens -> don't use isalnum, just treat them as normal characters! if you have unclosed quotes, just read them as normal characters!
  
 - parser: handle " and ' (double and single quotes), $ (in quotes too, unlike the redirections)
