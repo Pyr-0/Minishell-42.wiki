@@ -7,7 +7,7 @@ so, what all needs to be handled:
 
 - lexer: just divide all the tokens -> don't use isalnum, just treat them as normal characters! if you have unclosed quotes, just read them as normal characters!
  
-- parser: handle " and ' (double and single quotes), $ (in quotes too, unlike the redirections)
+- parser_expander: handle " and ' (double and single quotes), $ (in quotes too, unlike the redirections)
 > - maybe already pair into pipes (error: nothing to left or right of pipe), and connect to redirections (error: end of line or pipe to the right of redirection). mayyyyybe we can also already open the heredocs? not sure, would be kind of weird.
 
 - so now we have everything how it should be, and pipe/redirection errors are handled. now, we can start executing, right?
@@ -16,8 +16,8 @@ so, what all needs to be handled:
 ***
 ### proposal of structure:
 - **lexer:** divides tokens.
-- **parser:** expand double and single quotes and $. combine command blocks/use them as new tokens. check for incorrect redirection or pipe use. save those somewhere.
-- **expander:** create pipes and redirections, close unused ones, and save the ones that should be used. command block/token structure should be quite simple now.
+- **parser_expander:** expand double and single quotes and $. combine command blocks/use them as new tokens. check for incorrect redirection or pipe use. save those somewhere.
+- **input_output_handler:** create pipes and redirections, close unused ones, and save the ones that should be used. command block/token structure should be quite simple now.
 - **executor:** executes the command.  
 ***
 - code the inbuilt functions
