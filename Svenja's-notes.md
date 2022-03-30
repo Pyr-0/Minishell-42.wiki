@@ -21,7 +21,9 @@ so, what all needs to be handled:
 - **input_output_handler:** create pipes and redirections, close unused ones, and save the ones that should be used. command block/token structure should be quite simple now.
 - **executor:** executes the command.
 ***
-- **
+#### executor detailed
+- check if inbuilt
+- 
 ***
 - code the inbuilt functions
 - save environment variables somewhere, replace them when $ is used. -> what if word after $ is not in the env?
