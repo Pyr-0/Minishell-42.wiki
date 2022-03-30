@@ -19,7 +19,9 @@ so, what all needs to be handled:
 - **errors:** no ID next to redirection, another pipe or nothing next to a pipe
 - **parser_expander:** expand double and single quotes and $. combine command blocks/use them as new tokens. check for incorrect redirection or pipe use. save those somewhere.
 - **input_output_handler:** create pipes and redirections, close unused ones, and save the ones that should be used. command block/token structure should be quite simple now.
-- **executor:** executes the command.  
+- **executor:** executes the command.
+***
+- **
 ***
 - code the inbuilt functions
 - save environment variables somewhere, replace them when $ is used. -> what if word after $ is not in the env?
