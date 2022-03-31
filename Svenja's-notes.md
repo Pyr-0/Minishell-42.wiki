@@ -22,8 +22,22 @@ so, what all needs to be handled:
 - **executor:** executes the command.
 ***
 #### executor detailed
+THIS CAN GO IN PARSER? idk
+for every command block cmd:
 - check if inbuilt
-- 
+- check if cmd is at the path that we're given
+> - if so don't change cmd pointer
+> - if not! search for path.
+>> - find value of path with collect_varvalue
+>> - split PATH into its different paths (':' is delimiter)
+>> - then do strjoin with all those paths and cmd and test if there is access. if so, replace cmd with the strjoin and return. perhaps need to handle with and without backslash, not sure if we should handle
+- for every not found command, give error message
+- if any of these are neither inbuilt, nor can the path be found, give command not found error message and stop process
+- blablabla lol
+- argv converter (is ok with pathname)
+- env pointer converter (free?)
+- after those conversions, can free executor struct lel
+- should free those too after exec
 ***
 - code the inbuilt functions
 - save environment variables somewhere, replace them when $ is used. -> what if word after $ is not in the env?
