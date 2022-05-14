@@ -6,7 +6,7 @@
 `brew install readline`
 
 * to test for memory leaks, replace your `readline("<prompt>")` with `ft_strdup("<command_you_want_to_test>")` <br>
- this is helpful because readline has leaks and you only want to test for your OWN leaks. also remove `add_history` <br>
+ this is helpful because readline has leaks and you only want to test for your OWN leaks. also remove `add_history`. <br>
 if you don't have the exit function yet, or you just want to use a single command, it is helpful to use `break` after one or multiple loops. 
 
 * to actually use **valgrind**, initialize docker with [jeremie's guide](https://42born2code.slack.com/archives/C024QR1HT62/p1645098050278289) <br>
