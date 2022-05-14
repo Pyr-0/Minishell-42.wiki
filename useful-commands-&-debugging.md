@@ -5,7 +5,7 @@
 * How to install readline: <br> <br>
 `brew install readline`
 
-* to test for memory leaks, replace your `readline(<prompt>)` with `ft_strdup("<command_you_want_to_test>")` <br>
+* to test for memory leaks, replace your `readline("<prompt>")` with `ft_strdup("<command_you_want_to_test>")` <br>
  this is helpful because readline has leaks and you only want to test for your OWN leaks. also remove `add_history` <br>
 if you don't have the exit function yet, or you just want to use a single command, it is helpful to use `break` after one or multiple loops. 
 
