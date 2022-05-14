@@ -1,6 +1,4 @@
-which people have great minishells:
-- Eric / Davina
-- TJensen / Hannes
+
 ***
 so, what all needs to be handled:
 - in main loop: history append thingy
