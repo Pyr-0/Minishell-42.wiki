@@ -31,4 +31,4 @@ it is a little different from the one by jeremie, it shows more leaks, but other
 * vscode debugger is also really good! helps with keeping track of variables and their values, very useful. if you want to set it up, just hmu ^^
 
 <br>
-__made by shaas__
+*made by shaas*
