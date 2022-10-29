@@ -23,7 +23,7 @@ if you're on a new machine, also build the docker image with `docker build -t me
 it is a little different from the one by jeremie, it shows more leaks, but otherwise it's the same.
 
 # How to check for file descriptor leaks
-just as important as memory leaks are file descriptor leaks. don't fforget about them, they are just as bad!
+just as important as memory leaks are file descriptor leaks. don't forget about them, they are just as bad! <br>
 to check for open file descriptors, run `lsof -c minishell` in a different shell. it might be confusing at first, since there is a lot open, but usually, you only need to pay attention to `0u`, `1u`, `2u` and whatever comes after. these three are the standard open file descriptors, and if 3, 4, 5 or other adjacent numbers are open, that is probably an fd leak if you are not using those in that moment. also pay attention to the ***type*** and ***name*** of file descriptors open. if your leaking fd's name starts with `/dev/`, you have probably duplicated one of the standard file descriptors. otherwise, it is pretty easy to see what exactly is open, in case of a pipe, it will be of type `PIPE`, in case of a file, you can check `NAME` for the name of the file.
 
 # Other ways of debugging
