@@ -14,7 +14,7 @@ if you don't have the exit function yet, or you just want to use a single comman
 ### How to install and use valgrind
 **initialize docker with [jeremie's guide](https://42born2code.slack.com/archives/C024QR1HT62/p1645098050278289), with one tiny addition:** <br>
 * add this line to your dockerfile: <br>
-`RUN apt-get install g++libreadline6 libreadline6-dev -y` <br>
+`RUN apt-get install libreadline6 libreadline6-dev -y` <br>
 
 with every new time you logged in and want to use it, you have to start docker with the `init_docker.sh` script from **42toolbox**. <br>
 if you're on a new machine, also build the docker image with `docker build -t memory-test .`.
